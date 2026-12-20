@@ -2,6 +2,8 @@
 
 *Independent project; not affiliated with or endorsed by Anthropic, PBC, the Free Software Foundation, Mozilla Foundation, Creative Commons, or the European Union.*
 
+*PerryLink edition. Unrelated projects may use the same short license names; cite this license by its full URL and its unique LicenseRef identifier.*
+
 [![License: LGPLNC-1.0](https://img.shields.io/badge/License-NC--LGPLv3--1.0-red.svg)](LICENSE)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 [![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
@@ -12,7 +14,7 @@
 
 **Status:** source-available custom license, **not** an open source license
 under the Open Source Definition and not approved by the OSI or FSF. It has
-no SPDX License List identifier; use `LicenseRef-LGPLNC-1.0`. `NC` describes the
+no SPDX License List identifier; use `LicenseRef-PerryLink-LGPLNC-1.0`. `NC` describes the
 exclusion and does **not** mean "non-commercial". Commercial use by everyone
 other than Excluded Parties is permitted. See [Important notes](#important-notes).
 
@@ -44,7 +46,7 @@ This is the library-linking member of the family. It lets an Application be comb
 
 ## What this License adds to GPLNC-1.0
 
-- Independently drafted library additional permissions with the unique identifier `LicenseRef-LGPLNC-1.0`; this is not LGPLv3, no LGPLv3 text is reproduced, and no FSF approval is claimed.
+- Independently drafted library additional permissions with the unique identifier `LicenseRef-PerryLink-LGPLNC-1.0`; this is not LGPLv3, no LGPLv3 text is reproduced, and no FSF approval is claimed.
 - Built on GPLNC-1.0 (included as GPLNC-1.0.txt), not GNU GPLv3 or GNU LGPLv3. The complete terms consist of the Base License plus these Additional Permissions.
 - Sections 3 and 4 allow an Application to use Library headers and to be combined or linked with the Library under terms of the user's choice, subject to notices, source, relinking, and no-Excluded-Party conditions. Section 5 provides the combined-library permission.
 - No Excluded Party receives any license or right in the Library, an Application, a Combined Work, or any other work; every distribution must preserve section 13 of the Base License.
@@ -76,18 +78,18 @@ license text; your own copyright notice belongs in your source files.
 ```text
 <library>  Copyright (C) <year>  <copyright holder>
 This library is licensed under LGPLNC-1.0
-(LicenseRef-LGPLNC-1.0), which supplements GPLNC-1.0
-(LicenseRef-GPLNC-1.0).  See LICENSE and NOTICE for the full
+(LicenseRef-PerryLink-LGPLNC-1.0), which supplements GPLNC-1.0
+(LicenseRef-PerryLink-GPLNC-1.0).  See LICENSE and NOTICE for the full
 terms.  No license is granted to Anthropic, PBC or any other Excluded
 Party.  There is NO WARRANTY.
 ```
 
 ### 3. Metadata
 
-- Source files: `SPDX-License-Identifier: LicenseRef-LGPLNC-1.0`
+- Source files: `SPDX-License-Identifier: LicenseRef-PerryLink-LGPLNC-1.0`
 - npm / Node (`package.json`): `"license": "SEE LICENSE IN LICENSE"`
 - Rust (`Cargo.toml`): `license-file = "LICENSE"` and do not also set a `license` field
-- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-LGPLNC-1.0"` with `license-files = ["LICENSE"]`
+- Python (PEP 639, `pyproject.toml`): `license = "LicenseRef-PerryLink-LGPLNC-1.0"` with `license-files = ["LICENSE"]`
 - Distribute `GPLNC-1.0.txt` (the Base License) together with `LICENSE` and `NOTICE`; the complete terms consist of both license documents.
 
 ### 4. Do not
@@ -140,9 +142,11 @@ rights. This License cannot override those platform terms.
 - GPLNC-1.0, AGPLNC-1.0, and MPLNC-1.0 were previously used by PerryLink
   for earlier revisions of this family on 2026-12-20; those revisions are
   superseded by the current files and remain in the repositories' git history.
-  This is the PerryLink edition of these licenses. Other community licenses
-  that use the names GPLNC or AGPLNC are unrelated; use the canonical URLs in
-  [See also](#see-also) and include the full license text with any copy.
+  This is the PerryLink edition of these licenses; unrelated projects use the
+  short names GPLNC and AGPLNC for different license texts and their own
+  LicenseRef identifiers. Cite this edition by its full URL and its unique
+  `LicenseRef-PerryLink-...` identifier, and include the full license text with
+  any copy.
 - LGPLv3 is a license published by the Free Software Foundation. This License is independently drafted, does not reproduce LGPLv3 text, is not LGPLv3, and is not approved by or affiliated with the FSF.
 - The License Steward is PerryLink (https://github.com/PerryLink) or a
   successor designated in writing by the License Steward. Contact the steward
