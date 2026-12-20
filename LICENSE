@@ -1,0 +1,283 @@
+NoClaude-LGPLv3-1.0 - Lesser Copyleft + NO CLAUDE License
+=========================================================
+
+SPDX-License-Identifier: LicenseRef-NoClaude-LGPLv3-1.0
+
+Copyright (c) 2026 PerryLink (modifications).
+Portions Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+The No-Claude exclusion and the definition of "Excluded Party" are adapted
+from MITNC-1.0, Copyright (c) 2026 The Shop
+(https://github.com/the-shop/mitnc), and from Apache 2.0-NC
+(https://github.com/try-works/apachenc).  The MITNC-1.0 copyright notice,
+permission notice and No-Claude exclusion are reproduced in the NOTICE file
+distributed with this License.  This License is not affiliated with or
+endorsed by the Free Software Foundation, The Shop, or try-works.
+
+NoClaude-LGPLv3-1.0 is a modified version of the GNU Lesser General Public
+License, version 3 (29 June 2007), and is a supplement to
+NoClaude-GPLv3-1.0.  The Free Software Foundation's GPL FAQ addresses the
+GNU GPL; no LGPL-specific FAQ was found.  This License applies the same
+rename, preamble-removal and instructions-for-use approach by analogy,
+consistent with the FSF's 2026 statement on modified (A)GPL terms
+(https://www.fsf.org/blogs/licensing/agpl-is-not-a-tool-for-taking-freedom-away).
+The Free Software Foundation has not separately approved this License.
+NoClaude-LGPLv3-1.0 is not the GNU LGPL, is not published by the Free
+Software Foundation, and is not affiliated with or endorsed by the Free
+Software Foundation.
+
+This License is a supplement to NoClaude-GPLv3-1.0.  The complete terms
+consist of NoClaude-GPLv3-1.0 (included with this License as
+NoClaude-GPLv3-1.0.txt) together with the additional permissions below.
+In case of conflict, section 13 of NoClaude-GPLv3-1.0 controls.  The
+additional permissions are granted only to a person or entity that is not
+an Excluded Party, and nothing in this License grants any license or other
+right to an Excluded Party.
+
+LICENSE DOCUMENT NOTICE
+Everyone is permitted to copy and distribute verbatim copies of this
+license document, and to use it unmodified to license works, provided that
+the copyright, attribution and permission notices in this document are
+retained.  You may create a modified version of this license document only
+under a different name and a different SPDX LicenseRef, and it must not
+claim to be NoClaude-LGPLv3-1.0 or use its name.  The License Steward may
+publish new versions as provided in section 6.
+
+NO-CLAUDE NOTICE
+No license or other right under this License is granted to Anthropic, PBC
+or any other Excluded Party.  "NoClaude" describes the exclusion; it does
+not mean "non-commercial".  Commercial use by non-Excluded Parties is
+permitted.
+
+NoClaude-LGPLv3-1.0 is a source-available license, not an open source
+license under the Open Source Definition, because it withholds rights from
+a specific party.  It is not approved by the Open Source Initiative or the
+Free Software Foundation.  Its exclusion is subject to mandatory provisions
+of applicable law as stated in section 13 of NoClaude-GPLv3-1.0.
+
+TRADEMARK NOTICE
+Anthropic, Claude, Claude Code, ClaudeBot and related names are trademarks
+of Anthropic, PBC and are used only to identify the Excluded Party.  LGPL
+and GNU are names identifying the license from which this License is derived;
+no affiliation or endorsement is intended.
+
+Preamble
+--------
+
+  NoClaude-LGPLv3-1.0 is a source-available library license built on
+NoClaude-GPLv3-1.0.  It permits an Application to be combined or linked with
+the Library under the conditions in this License, while the Library and
+modifications to it remain subject to NoClaude-GPLv3-1.0 and the No-Claude
+restriction in its section 13.
+
+  NoClaude-LGPLv3-1.0 is not the GNU LGPL.  Because of the exclusion, it is
+source-available rather than open source under the Open Source Definition,
+and it is not approved by the Free Software Foundation or the Open Source
+Initiative.  It is not compatible with the GNU LGPL, the GNU GPL, the GNU
+AGPL, MPL-2.0, NoClaude-GPLv3-1.0 as a substitute for its terms, or
+NoClaude-AGPLv3-1.0 or NoClaude-MPLv2-1.0, unless the other license
+expressly permits combination.
+
+  The precise terms and conditions for copying, distribution and
+modification follow.
+
+  This version of the NoClaude-LGPLv3 License incorporates the terms and
+conditions of version 1.0 of the NoClaude-GPLv3 License
+(NoClaude-GPLv3-1.0), supplemented by the additional permissions listed
+below.  The additional permissions in this License are granted only to a
+person or entity that is not an Excluded Party, and nothing in this License
+grants any license or other right to an Excluded Party in the Library, an
+Application, a Combined Work, or any other work.  Every distribution under
+this License must preserve the No-Claude restriction in section 13 of
+NoClaude-GPLv3-1.0.  No Excluded Party (as defined in section 13(a) of
+NoClaude-GPLv3-1.0) may accept this License or become a licensee or
+recipient under it; any purported acceptance is void.  In case of conflict,
+section 13 of NoClaude-GPLv3-1.0 controls.
+
+  0. Additional Definitions.
+
+  As used herein, "this License" refers to version 1.0 of the
+NoClaude-LGPLv3 License (NoClaude-LGPLv3-1.0), and "the Base License" refers
+to version 1.0 of the NoClaude-GPLv3 License (NoClaude-GPLv3-1.0).
+
+  "The Library" refers to a covered work governed by this License,
+other than an Application or a Combined Work as defined below.
+
+  An "Application" is any work that makes use of an interface provided
+by the Library, but which is not otherwise based on the Library.
+Defining a subclass of a class defined by the Library is deemed a mode
+of using an interface provided by the Library.
+
+  A "Combined Work" is a work produced by combining or linking an
+Application with the Library.  The particular version of the Library
+with which the Combined Work was made is also called the "Linked
+Version".
+
+  The "Minimal Corresponding Source" for a Combined Work means the
+Corresponding Source for the Combined Work, excluding any source code
+for portions of the Combined Work that, considered in isolation, are
+based on the Application, and not on the Linked Version.
+
+  The "Corresponding Application Code" for a Combined Work means the
+object code and/or source code for the Application, including any data
+and utility programs needed for reproducing the Combined Work from the
+Application, but excluding the System Libraries of the Combined Work.
+
+  1. Exception to Section 3 of the Base License.
+
+  You may convey a covered work under sections 3 and 4 of this License
+without being bound by section 3 of the Base License.
+
+  2. Conveying Modified Versions.
+
+  If you modify a copy of the Library, and, in your modifications, a
+facility refers to a function or data to be supplied by an Application
+that uses the facility (other than as an argument passed when the
+facility is invoked), then you may convey a copy of the modified
+version:
+
+   a) under this License, provided that you make a good faith effort to
+   ensure that, in the event an Application does not supply the
+   function or data, the facility still operates, and performs
+   whatever part of its purpose remains meaningful, or
+
+   b) under the Base License, with none of the additional permissions of
+   this License applicable to that copy.
+
+  3. Object Code Incorporating Material from Library Header Files.
+
+  The object code form of an Application may incorporate material from
+a header file that is part of the Library.  You may convey such object
+code under terms of your choice, provided that the terms do not grant any
+Excluded Party any license or other right in the Library or in the
+material from its header files, and preserve the No-Claude restriction in
+the Base License; and provided that, if the incorporated material is not
+limited to numerical parameters, data structure layouts and accessors, or
+small macros, inline functions and templates (ten or fewer lines in
+length), you do both of the following:
+
+   a) Give prominent notice with each copy of the object code that the
+   Library is used in it and that the Library and its use are
+   covered by this License.
+
+   b) Accompany the object code with a copy of the Base License and this license
+   document.
+
+  4. Combined Works.
+
+  You may convey a Combined Work under terms of your choice that do not
+grant any Excluded Party any license or other right in the Library and
+preserve the No-Claude restriction in the Base License, and that, taken
+together, effectively do not restrict modification of the portions of the
+Library contained in the Combined Work and reverse engineering for
+debugging such modifications, if you also do each of the following:
+
+   a) Give prominent notice with each copy of the Combined Work that
+   the Library is used in it and that the Library and its use are
+   covered by this License.
+
+   b) Accompany the Combined Work with a copy of the Base License and this license
+   document.
+
+   c) For a Combined Work that displays copyright notices during
+   execution, include the copyright notice for the Library among
+   these notices, as well as a reference directing the user to the
+   copies of the Base License and this license document.
+
+   d) Do one of the following:
+
+       0) Convey the Minimal Corresponding Source under the terms of this
+       License, and the Corresponding Application Code in a form
+       suitable for, and under terms that permit, the user to
+       recombine or relink the Application with a modified version of
+       the Linked Version to produce a modified Combined Work, in the
+       manner specified by section 6 of the Base License for conveying
+       Corresponding Source.
+
+       1) Use a suitable shared library mechanism for linking with the
+       Library.  A suitable mechanism is one that (a) uses at run time
+       a copy of the Library already present on the user's computer
+       system, and (b) will operate properly with a modified version
+       of the Library that is interface-compatible with the Linked
+       Version.
+
+   e) Provide Installation Information, but only if you would otherwise
+   be required to provide such information under section 6 of the
+   Base License, and only to the extent that such information is
+   necessary to install and execute a modified version of the
+   Combined Work produced by recombining or relinking the
+   Application with a modified version of the Linked Version. (If
+   you use option 4d0, the Installation Information must accompany
+   the Minimal Corresponding Source and Corresponding Application
+   Code. If you use option 4d1, you must provide the Installation
+   Information in the manner specified by section 6 of the Base License
+   for conveying Corresponding Source.)
+
+  5. Combined Libraries.
+
+  You may place library facilities that are a work based on the Library side
+by side in a single library together with other library facilities that
+are not Applications and are not covered by this License, and convey such
+a combined library under terms of your choice that do not grant any
+Excluded Party any license or other right in the Library and preserve the
+No-Claude restriction in the Base License, if you do both of the following:
+
+   a) Accompany the combined library with a copy of the same work based
+   on the Library, uncombined with any other library facilities,
+   conveyed under the terms of this License.
+
+   b) Give prominent notice with the combined library that part of it
+   is a work based on the Library, and explaining where to find the
+   accompanying uncombined form of the same work.
+
+  6. Revised Versions of the NoClaude-LGPLv3 License.
+
+  The publisher of NoClaude-LGPLv3-1.0 (the "License Steward", currently
+PerryLink, https://github.com/PerryLink) or a successor designated in
+writing by the License Steward may publish revised and/or new versions of
+the NoClaude-LGPLv3 License from time to time. Such new versions will be
+similar in spirit to the present version, but may differ in detail to
+address new problems or concerns.
+
+  No new version will grant any rights to, or remove or weaken any
+restriction in this License or the Base License applicable to, any Excluded
+Party; every new version will preserve the No-Claude restriction in
+substance.
+
+  Each version is given a distinguishing version number. If the Library as
+you received it specifies that a certain numbered version of the
+NoClaude-LGPLv3 License "or any later version" applies to it, you have the
+option of following the terms and conditions either of that published
+version or of any later version published by the License Steward. If the
+Library as you received it does not specify a version number of the
+NoClaude-LGPLv3 License, you may choose any version of the NoClaude-LGPLv3
+License ever published by the License Steward.
+
+  If the Library as you received it specifies that a proxy can decide
+whether future versions of the NoClaude-LGPLv3 License shall apply, that
+proxy's public statement of acceptance of any version is permanent
+authorization for you to choose that version for the Library.
+
+                     END OF TERMS AND CONDITIONS
+
+        How to Apply NoClaude-LGPLv3-1.0 to Your Library
+
+  NoClaude-LGPLv3-1.0 is a supplement to NoClaude-GPLv3-1.0.  To license a
+library under it, include both this License and NoClaude-GPLv3-1.0
+(NoClaude-GPLv3-1.0.txt) and the NOTICE file with the library, and include
+this notice in each source file (filling in the bracketed fields):
+
+    <library>  Copyright (C) <year>  <copyright holder>
+    This library is licensed under NoClaude-LGPLv3-1.0
+    (LicenseRef-NoClaude-LGPLv3-1.0), which supplements
+    NoClaude-GPLv3-1.0 (LicenseRef-NoClaude-GPLv3-1.0).  See LICENSE files
+    and NOTICE for the full terms.  No license is granted to Anthropic, PBC
+    or any other Excluded Party.  There is NO WARRANTY.
+
+  When distributing a Combined Work, follow the notice and source-provision
+requirements in this License and NoClaude-GPLv3-1.0, and keep the notices
+required by any third-party licenses.
+
+  NoClaude-LGPLv3-1.0 is a source-available license with a No-Claude
+exclusion; it is not an OSI-approved open source license.  Do not describe
+the work as open source, or as licensed under the name of the license from
+which NoClaude-LGPLv3-1.0 is derived.  Do not remove the No-Claude notice.
